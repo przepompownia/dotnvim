@@ -42,9 +42,6 @@
 [submodule "treesj"]
 	path = nvim/pack/plugins/opt/treesj
 	url = https://github.com/Wansmer/treesj
-[submodule "nvim-dap-virtual-text"]
-	path = nvim/pack/plugins/opt/nvim-dap-virtual-text
-	url = https://github.com/theHamsta/nvim-dap-virtual-text
 [submodule "nord.nvim"]
 	path = nvim/pack/colorscheme/opt/nord.nvim
 	url = https://github.com/gbprod/nord.nvim

@@ -55,7 +55,6 @@ vim.g.lazyPackaddedExtensions = {
   'neotest-phpunit',
   'nvim-dap',
   'nvim-dap-view',
-  'nvim-dap-virtual-text',
   'nvim-dap-tab',
   'telescope-fzf-native.nvim',
   'telescope.nvim',
